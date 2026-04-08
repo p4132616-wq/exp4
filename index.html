@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body id="b" style="text-align:center; font-family:sans-serif; padding:50px">
+
+    <h1 id="h">Welcome</h1>
+    <p id="p">Content will change here.</p>
+    
+    <button onclick="change()">Click Me</button>
+
+    <script>
+        function change() {
+            document.getElementById('h').innerText = "Updated!";
+            document.getElementById('p').innerHTML = "The <b>DOM</b> has been modified.";
+            document.getElementById('b').style.background = "#ddd";
+        }
+    </script>
+
+</body>
+</html>
